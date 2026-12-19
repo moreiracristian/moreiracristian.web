@@ -1,8 +1,7 @@
 "use client";
 
 import { useLang } from "@/contexts/LanguageContext";
-import { ExternalLink, Zap } from "lucide-react";
-
+import { Zap } from "lucide-react";
 
 export default function Projects() {
   const { tr } = useLang();
@@ -40,7 +39,7 @@ export default function Projects() {
             >
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: "0.75rem", gap: "0.75rem" }}>
                 <div style={{ display: "flex", alignItems: "center", gap: "0.6rem", minWidth: 0 }}>
-                  {"logo" in item && item.logo && (
+                  {"logo" in item && typeof item.logo === "string" && (
                     <img
                       src={item.logo}
                       alt=""
@@ -53,19 +52,6 @@ export default function Projects() {
                     {item.company}
                   </span>
                 </div>
-                {"link" in item && item.link && (
-                  <a
-                    href={item.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    style={{ color: "var(--text-muted)", opacity: 0.5, transition: "opacity 0.2s" }}
-                    aria-label="Ver en GitHub"
-                    onMouseEnter={(e) => (e.currentTarget.style.opacity = "1")}
-                    onMouseLeave={(e) => (e.currentTarget.style.opacity = "0.5")}
-                  >
-                    <ExternalLink size={16} />
-                  </a>
-                )}
               </div>
 
               <h3 style={{ fontSize: "1rem", fontWeight: 600, marginBottom: "0.5rem", color: "var(--text-primary)" }}>
