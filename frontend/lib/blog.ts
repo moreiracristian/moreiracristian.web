@@ -16,6 +16,306 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: "como-leer-un-tablero-comercial-de-ventas",
+    date: "2026-12-19",
+    readTime: 7,
+    tags: ["Power BI", "Ventas", "Márgenes"],
+    title: {
+      es: "Cómo leer un tablero comercial de ventas sin quedarte en el total",
+      en: "How to read a commercial sales dashboard without stopping at the total",
+    },
+    excerpt: {
+      es: "Un tablero puede mostrar ventas altas y un margen sano, y aun así esconder el problema. La lectura útil empieza cuando abrís el total por canal, zona y categoría.",
+      en: "A dashboard can show strong sales and a healthy margin and still hide the problem. The useful reading starts when you open the total by channel, region, and category.",
+    },
+    content: {
+      es: [
+        {
+          type: "paragraph",
+          text: "Armé un tablero comercial en Power BI sobre un set de ventas de tecnología: 1.000 órdenes, 200 clientes y operaciones entre julio 2022 y enero 2023. El inicio muestra lo que cualquier dueño quiere ver primero: ventas por $131,1 millones y margen bruto de 31,4%. Ese número sirve para ubicarse. No alcanza para decidir.",
+        },
+        {
+          type: "paragraph",
+          text: "La pregunta correcta no es si el total está bien. Es de dónde sale ese total, qué lo sostiene y qué lo está diluyendo. En este caso, el margen general se ve estable. El mix de productos, no.",
+        },
+        {
+          type: "heading",
+          text: "Primero: el total, después el corte",
+        },
+        {
+          type: "paragraph",
+          text: "El canal digital concentró el 62,5% de las ventas y 610 de las 1.000 órdenes. El canal físico aportó el 37,5% restante. Hasta ahí, parece un negocio más digital que de mostrador. Pero el margen de ambos canales fue casi el mismo: 31,4% en digital y 31,5% en físico. El canal explica volumen. No explica rentabilidad.",
+        },
+        {
+          type: "paragraph",
+          text: "Buenos Aires concentró el 59,5% de las ventas. Santa Fe y Córdoba quedaron cerca del 13% cada una. Esa concentración importa para stock, logística y foco comercial. Tampoco dice, por sí sola, si esas ventas dejan margen.",
+        },
+        {
+          type: "quote",
+          text: "Un KPI de inicio sirve para saber si hay que mirar. La decisión aparece cuando el mismo número se abre por categoría.",
+        },
+        {
+          type: "heading",
+          text: "El mix que el 31,4% no muestra",
+        },
+        {
+          type: "paragraph",
+          text: "Los plotters representaron el 31% de las ventas y dejaron un margen del 20%. Las laptops representaron el 28,2% y dejaron un 40%. Dos familias con peso parecido en la facturación, y el doble de diferencia en lo que queda después del costo.",
+        },
+        {
+          type: "paragraph",
+          text: "Si el equipo comercial empuja plotters porque mueven ticket alto, el total de ventas puede crecer y el margen de la empresa puede quedarse quieto o bajar. El tablero de inicio no alerta eso. La vista por categoría, sí.",
+        },
+        {
+          type: "heading",
+          text: "Qué mirar cada semana",
+        },
+        {
+          type: "list",
+          items: [
+            "Ventas y margen bruto del período, contra el período anterior. El total dice si hay que profundizar.",
+            "Participación y margen por canal. Si un canal crece y su margen cae, hay descuentos, mix o costos que revisar.",
+            "Participación y margen por provincia o ciudad. Una zona puede vender mucho y dejar poco.",
+            "Las categorías que más facturan, con su margen al lado. El ranking de ventas sin margen es una lista incompleta.",
+            "El mes en curso contra el mismo mes del año anterior, cuando haya historia. En este set, diciembre 2022 fue el pico, con $23,2 millones.",
+          ],
+        },
+        {
+          type: "heading",
+          text: "Qué no hace falta para empezar",
+        },
+        {
+          type: "paragraph",
+          text: "No hace falta un modelo predictivo ni un sistema nuevo. Hace falta un modelo de datos ordenado: órdenes, detalle, clientes, productos y una tabla de ciudades. Con eso, Power Query limpia y Power BI muestra el mismo número cortado de varias formas.",
+        },
+        {
+          type: "paragraph",
+          text: "El tablero que armé tiene tres páginas: inicio con KPIs, resumen por provincia y ciudad, y una vista específica de Buenos Aires. Esa estructura alcanza para una PyME que hoy mira las ventas en una planilla y no ve el mix.",
+        },
+        {
+          type: "paragraph",
+          text: "Si tus reportes muestran el total y no te dicen qué categoría o canal está moviendo el margen, escribime. En la primera conversación podemos ver qué datos ya tenés y qué corte conviene armar primero.",
+        },
+      ],
+      en: [
+        {
+          type: "paragraph",
+          text: "I built a commercial dashboard in Power BI on a technology sales dataset: 1,000 orders, 200 customers, and operations between July 2022 and January 2023. The home page shows what any owner wants to see first: ARS 131.1 million in sales and a 31.4% gross margin. That number is useful for orientation. It is not enough to decide.",
+        },
+        {
+          type: "paragraph",
+          text: "The right question is not whether the total looks fine. It is where that total comes from, what holds it up, and what is diluting it. In this case, the overall margin looks stable. The product mix does not.",
+        },
+        {
+          type: "heading",
+          text: "First the total, then the cut",
+        },
+        {
+          type: "paragraph",
+          text: "The digital channel accounted for 62.5% of sales and 610 of the 1,000 orders. The physical channel contributed the remaining 37.5%. So far, it looks like a business that sells more online than over the counter. But the margin in both channels was almost the same: 31.4% digital and 31.5% physical. Channel explains volume. It does not explain profitability.",
+        },
+        {
+          type: "paragraph",
+          text: "Buenos Aires accounted for 59.5% of sales. Santa Fe and Córdoba were close to 13% each. That concentration matters for stock, logistics, and commercial focus. It still does not say, by itself, whether those sales leave margin.",
+        },
+        {
+          type: "quote",
+          text: "A home-page KPI tells you whether to look closer. The decision appears when the same number is opened by category.",
+        },
+        {
+          type: "heading",
+          text: "The mix that 31.4% does not show",
+        },
+        {
+          type: "paragraph",
+          text: "Plotters represented 31% of sales and left a 20% margin. Laptops represented 28.2% and left 40%. Two families with similar weight in revenue, and twice the difference in what remains after cost.",
+        },
+        {
+          type: "paragraph",
+          text: "If the sales team pushes plotters because they move a high ticket, total sales can grow while company margin stays flat or falls. The home dashboard does not alert that. The category view does.",
+        },
+        {
+          type: "heading",
+          text: "What to review every week",
+        },
+        {
+          type: "list",
+          items: [
+            "Sales and gross margin for the period, against the previous period. The total tells you whether to dig deeper.",
+            "Share and margin by channel. If a channel grows and its margin falls, discounts, mix, or costs need a review.",
+            "Share and margin by province or city. A region can sell a lot and leave little.",
+            "The categories that invoice the most, with margin beside them. A sales ranking without margin is an incomplete list.",
+            "The current month against the same month last year, once there is history. In this dataset, December 2022 was the peak, at ARS 23.2 million.",
+          ],
+        },
+        {
+          type: "heading",
+          text: "What you do not need to start",
+        },
+        {
+          type: "paragraph",
+          text: "You do not need a predictive model or a new system. You need an ordered data model: orders, order lines, customers, products, and a city table. With that, Power Query cleans the data and Power BI shows the same number cut in several ways.",
+        },
+        {
+          type: "paragraph",
+          text: "The dashboard I built has three pages: a KPI home, a province and city summary, and a specific Buenos Aires view. That structure is enough for an SME that currently reads sales in a spreadsheet and cannot see the mix.",
+        },
+        {
+          type: "paragraph",
+          text: "If your reports show the total and do not tell you which category or channel is moving margin, reach out. In the first conversation we can see which data you already have and which cut is worth building first.",
+        },
+      ],
+    },
+  },
+  {
+    slug: "salarios-e-inflacion-como-leer-el-costo-laboral",
+    date: "2026-12-12",
+    readTime: 6,
+    tags: ["Costos", "Salarios", "PyMEs"],
+    title: {
+      es: "Salarios e inflación: cómo leer el costo laboral de una PyME",
+      en: "Wages and inflation: how to read an SME's labor cost",
+    },
+    excerpt: {
+      es: "Que el salario promedio le gane o le empate a la inflación no dice cuánto te cuesta tu equipo. El promedio nacional tampoco sirve como referencia local.",
+      en: "Whether the average wage beats or ties inflation does not tell you what your team costs. The national average is also a poor local benchmark.",
+    },
+    content: {
+      es: [
+        {
+          type: "paragraph",
+          text: "Cuando una PyME habla de costos, suele mirar mercadería, alquiler y servicios. El costo laboral aparece después, muchas veces como un número de liquidación y no como una serie. Crucé la remuneración promedio de los trabajadores registrados del sector privado, publicada por OEDE, con el IPC de INDEC. El objetivo no fue armar un ranking de provincias. Fue ver qué preguntas puede responder esa comparación.",
+        },
+        {
+          type: "heading",
+          text: "El promedio nacional no es tu mercado",
+        },
+        {
+          type: "paragraph",
+          text: "En noviembre 2025 el salario promedio registrado en Chaco fue $1.329.194. El promedio nacional fue $1.845.743. La diferencia es de 28%. En diciembre, con el aguinaldo, Chaco llegó a $1.986.799 y el total país a $2.774.423. La brecha se mantuvo.",
+        },
+        {
+          type: "paragraph",
+          text: "Si una empresa chaqueña usa el promedio nacional para presupuestar sueldos, parte de un número que no describe su mercado. Si usa solo su propia liquidación y no la compara con nada, tampoco ve si se está alejando o acercando al entorno.",
+        },
+        {
+          type: "quote",
+          text: "El salario de tu equipo se lee contra tres referencias: tu propia historia, la inflación y el promedio de tu provincia.",
+        },
+        {
+          type: "heading",
+          text: "Empatar la inflación no cierra la discusión",
+        },
+        {
+          type: "paragraph",
+          text: "Entre noviembre 2024 y noviembre 2025, el salario promedio en Chaco subió 31,0%. El promedio nacional subió 30,8%. El IPC interanual de noviembre 2025 fue 31,4%. En ese corte, los salarios registrados acompañaron de cerca a los precios. Eso no significa que el costo laboral haya dejado de importar.",
+        },
+        {
+          type: "list",
+          items: [
+            "Si tus precios subieron menos que tus sueldos, el margen se achica aunque el salario 'le gane' a la inflación en el promedio provincial.",
+            "Si tu plantel tiene una composición distinta al promedio —más personal calificado, más horas extra, más antigüedad— tu costo puede moverse distinto a la serie de OEDE.",
+            "Diciembre distorsiona la lectura: el aguinaldo sube el promedio y no es un aumento permanente. Comparar diciembre contra noviembre lleva a conclusiones falsas.",
+          ],
+        },
+        {
+          type: "heading",
+          text: "La inflación no se detuvo en diciembre",
+        },
+        {
+          type: "paragraph",
+          text: "La serie salarial que usé llega a diciembre 2025. El IPC sigue después. En mayo 2026 la inflación interanual fue 33,2% y la mensual, 2,15%. Los precios regulados, donde entran varios servicios, subieron 44,5% interanual. Una PyME que congeló su lectura de costos en el cierre de 2025 ya está mirando un mapa viejo.",
+        },
+        {
+          type: "heading",
+          text: "Tres números para revisar cada mes",
+        },
+        {
+          type: "list",
+          items: [
+            "Costo laboral total de tu empresa, incluyendo cargas, contra el mes anterior y contra el mismo mes del año pasado.",
+            "Ese costo como porcentaje de las ventas. Si las ventas no acompañan, el problema no es solo el aumento: es la productividad comercial.",
+            "IPC del mes y, si tu estructura depende de luz, gas o transporte, también el IPC de regulados. El nivel general puede quedarse corto.",
+          ],
+        },
+        {
+          type: "paragraph",
+          text: "Con esos tres números ya se puede conversar un aumento, un precio o un turno extra con evidencia. El promedio provincial sirve de contexto. La decisión sale de tu propia serie.",
+        },
+        {
+          type: "paragraph",
+          text: "Si querés armar esa lectura para tu PyME, con tus sueldos y tus ventas, escribime. En la primera conversación vemos qué datos ya tenés y qué indicador conviene seguir primero.",
+        },
+      ],
+      en: [
+        {
+          type: "paragraph",
+          text: "When an SME talks about costs, it usually looks at goods, rent, and utilities. Labor cost often shows up later, as a payroll total rather than a series. I crossed the average pay of registered private-sector workers, published by OEDE, with INDEC's CPI. The goal was not to rank provinces. It was to see which questions that comparison can answer.",
+        },
+        {
+          type: "heading",
+          text: "The national average is not your market",
+        },
+        {
+          type: "paragraph",
+          text: "In November 2025 the average registered wage in Chaco was ARS 1,329,194. The national average was ARS 1,845,743. The gap is 28%. In December, with the year-end bonus, Chaco reached ARS 1,986,799 and the country total ARS 2,774,423. The gap held.",
+        },
+        {
+          type: "paragraph",
+          text: "If a company in Chaco uses the national average to budget wages, it starts from a number that does not describe its market. If it uses only its own payroll and compares it with nothing, it also cannot see whether it is moving away from or closer to its surroundings.",
+        },
+        {
+          type: "quote",
+          text: "Your team's wage is read against three references: your own history, inflation, and your province's average.",
+        },
+        {
+          type: "heading",
+          text: "Matching inflation does not close the discussion",
+        },
+        {
+          type: "paragraph",
+          text: "Between November 2024 and November 2025, the average wage in Chaco rose 31.0%. The national average rose 30.8%. Annual CPI in November 2025 was 31.4%. In that cut, registered wages closely tracked prices. That does not mean labor cost stopped mattering.",
+        },
+        {
+          type: "list",
+          items: [
+            "If your prices rose less than your wages, margin shrinks even if wages 'beat' inflation in the provincial average.",
+            "If your staff mix differs from the average — more skilled roles, more overtime, more seniority — your cost can move differently from the OEDE series.",
+            "December distorts the reading: the year-end bonus lifts the average and is not a permanent raise. Comparing December with November leads to false conclusions.",
+          ],
+        },
+        {
+          type: "heading",
+          text: "Inflation did not stop in December",
+        },
+        {
+          type: "paragraph",
+          text: "The wage series I used runs through December 2025. CPI continues after that. In May 2026 annual inflation was 33.2% and monthly inflation was 2.15%. Regulated prices, which include several utilities, rose 44.5% year over year. An SME that froze its cost reading at the end of 2025 is already looking at an old map.",
+        },
+        {
+          type: "heading",
+          text: "Three numbers to review every month",
+        },
+        {
+          type: "list",
+          items: [
+            "Your company's total labor cost, including contributions, against the previous month and the same month last year.",
+            "That cost as a percentage of sales. If sales do not keep up, the problem is not only the raise: it is commercial productivity.",
+            "Monthly CPI and, if your cost structure depends on power, gas, or transport, regulated CPI as well. The general index can fall short.",
+          ],
+        },
+        {
+          type: "paragraph",
+          text: "With those three numbers you can already discuss a raise, a price, or an extra shift with evidence. The provincial average is context. The decision comes from your own series.",
+        },
+        {
+          type: "paragraph",
+          text: "If you want to build that reading for your SME, with your wages and your sales, reach out. In the first conversation we can see which data you already have and which indicator is worth tracking first.",
+        },
+      ],
+    },
+  },
+  {
     slug: "cuando-un-modelo-predictivo-tiene-sentido",
     date: "2026-05-27",
     readTime: 7,
