@@ -3,6 +3,7 @@
 import { useLang } from "@/contexts/LanguageContext";
 import { ExternalLink, Zap } from "lucide-react";
 
+
 export default function Projects() {
   const { tr } = useLang();
   const p = tr.projects;
@@ -37,10 +38,21 @@ export default function Projects() {
                 e.currentTarget.style.boxShadow = "var(--shadow-card)";
               }}
             >
-              <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: "0.75rem" }}>
-                <span style={{ fontSize: "0.75rem", fontWeight: 500, color: "var(--accent-cyan)" }}>
-                  {item.company}
-                </span>
+              <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: "0.75rem", gap: "0.75rem" }}>
+                <div style={{ display: "flex", alignItems: "center", gap: "0.6rem", minWidth: 0 }}>
+                  {"logo" in item && item.logo && (
+                    <img
+                      src={item.logo}
+                      alt=""
+                      width={28}
+                      height={28}
+                      style={{ width: "28px", height: "28px", objectFit: "contain", flexShrink: 0 }}
+                    />
+                  )}
+                  <span style={{ fontSize: "0.75rem", fontWeight: 500, color: "var(--accent-cyan)" }}>
+                    {item.company}
+                  </span>
+                </div>
                 {"link" in item && item.link && (
                   <a
                     href={item.link}
@@ -83,15 +95,12 @@ export default function Projects() {
 
         <div style={{ textAlign: "center" }}>
           <a
-            href="https://github.com/moreiracristian"
-            target="_blank"
-            rel="noopener noreferrer"
-            style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", fontSize: "0.875rem", fontWeight: 500, color: "var(--text-muted)", textDecoration: "none", transition: "color 0.2s" }}
-            onMouseEnter={(e) => (e.currentTarget.style.color = "var(--accent-blue)")}
-            onMouseLeave={(e) => (e.currentTarget.style.color = "var(--text-muted)")}
+            href="#contacto"
+            style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", fontSize: "0.875rem", fontWeight: 600, color: "var(--accent-blue)", textDecoration: "none", transition: "opacity 0.2s" }}
+            onMouseEnter={(e) => (e.currentTarget.style.opacity = "0.75")}
+            onMouseLeave={(e) => (e.currentTarget.style.opacity = "1")}
           >
-            <ExternalLink size={16} />
-            Ver todos los proyectos en GitHub
+            {p.cta}
           </a>
         </div>
       </div>
