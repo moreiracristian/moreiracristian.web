@@ -58,9 +58,19 @@ POSTGRES_URL=postgres://...
 
 # Resend (emails de contacto — opcional en desarrollo)
 RESEND_API_KEY=re_...
+
+# Destinatario de avisos. Mientras el from sea onboarding@resend.dev,
+# Resend solo entrega al email de la cuenta de Resend.
+CONTACT_TO_EMAIL=moreiracristian@hotmail.com
+CONTACT_FROM_EMAIL=Sitio Web <onboarding@resend.dev>
+
+# Clave del listado privado en /admin
+ADMIN_PASSWORD=cambia-esta-clave
 ```
 
 Sin `RESEND_API_KEY`, el formulario de contacto igual guarda en DB pero no envía email.
+
+Para recibir avisos en `moreiracristian@2moreit.com` hay que verificar un dominio propio en Resend y cambiar `CONTACT_FROM_EMAIL` a una dirección de ese dominio.
 
 ## Desarrollo local
 
@@ -74,7 +84,9 @@ La app queda disponible en `http://localhost:3000`.
 
 ## Base de datos
 
-El formulario de contacto persiste mensajes en una tabla `contacts`. Para crearla en Neon:
+El formulario de contacto persiste mensajes en una tabla `contacts`. El newsletter usa `subscribers`. El listado privado está en `/admin` y pide `ADMIN_PASSWORD`.
+
+Para crear `contacts` en Neon:
 
 ```sql
 CREATE TABLE contacts (
