@@ -37,7 +37,7 @@ export default function Footer() {
   ];
 
   return (
-    <footer style={{ background: "#0F1E45", borderTop: "1px solid rgba(255,255,255,0.06)", width: "100%", padding: "4rem 0 2rem" }}>
+    <footer className="geo-pattern-orange" style={{ width: "100%", padding: "4rem 0 2rem" }}>
       <div style={{ width: "100%", maxWidth: "72rem", margin: "0 auto", padding: "0 1.5rem", boxSizing: "border-box" }}>
         {/* Top grid */}
         <div className="footer-grid">
@@ -49,7 +49,7 @@ export default function Footer() {
                 alt="Cristian Moreira"
                 width={40}
                 height={40}
-                style={{ display: "block", mixBlendMode: "screen" }}
+                style={{ display: "block" }}
               />
             </a>
             <p style={{ fontSize: "0.75rem", lineHeight: 1.7, color: "rgba(255,255,255,0.55)", margin: 0 }}>
@@ -63,7 +63,7 @@ export default function Footer() {
           {/* Links */}
           <div style={{ display: "flex", flexDirection: "column", gap: "0.75rem" }}>
             <p style={{ fontSize: "0.75rem", fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.08em", color: "rgba(255,255,255,0.5)", marginBottom: "0.25rem" }}>
-              Navegación
+              {f.navTitle}
             </p>
             {links.map((l) => (
               <a
@@ -81,7 +81,7 @@ export default function Footer() {
           {/* Social */}
           <div style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
             <p style={{ fontSize: "0.75rem", fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.08em", color: "rgba(255,255,255,0.5)", marginBottom: "0.25rem" }}>
-              Contacto
+              {f.contactTitle}
             </p>
             <div style={{ display: "flex", gap: "0.75rem" }}>
               {socials.map((s) => (
@@ -139,7 +139,7 @@ export default function Footer() {
               onMouseEnter={(e) => (e.currentTarget.style.background = "rgba(37,211,102,0.18)")}
               onMouseLeave={(e) => (e.currentTarget.style.background = "rgba(37,211,102,0.1)")}
             >
-              WhatsApp directo →
+              {f.whatsapp}
             </a>
           </div>
         </div>
@@ -160,8 +160,8 @@ export default function Footer() {
             © {year} {f.copy}
           </p>
           <p style={{ fontSize: "0.75rem", color: "rgba(255,255,255,0.4)", margin: 0 }}>
-            Desarrollado por{" "}
-            <span className="gradient-text" style={{ fontWeight: 600 }}>2moreit</span>
+            {f.builtBy}{" "}
+            <span style={{ fontWeight: 700, color: "#FFFFFF" }}>2moreit</span>
           </p>
         </div>
       </div>

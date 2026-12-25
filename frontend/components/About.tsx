@@ -43,7 +43,7 @@ export default function About() {
             onMouseEnter={(e) => (e.currentTarget.style.opacity = "0.75")}
             onMouseLeave={(e) => (e.currentTarget.style.opacity = "1")}
           >
-            Ver perfil completo en LinkedIn →
+            {a.linkedin}
           </a>
         </div>
       </div>

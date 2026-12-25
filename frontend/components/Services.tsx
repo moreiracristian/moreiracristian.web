@@ -50,10 +50,19 @@ export default function Services() {
                 <h3 style={{ fontSize: "1rem", fontWeight: 600, marginBottom: "0.5rem", color: "var(--text-primary)" }}>
                   {item.title}
                 </h3>
-                <p style={{ fontSize: "0.875rem", lineHeight: 1.65, color: "var(--text-muted)", flex: 1 }}>
+                <p style={{ fontSize: "0.875rem", lineHeight: 1.65, color: "var(--text-muted)", marginBottom: "0.85rem" }}>
                   {item.desc}
                 </p>
-                <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem", marginTop: "1rem" }}>
+                {"points" in item && item.points && (
+                  <ul style={{ margin: "0 0 1rem", paddingLeft: "1.1rem", display: "flex", flexDirection: "column", gap: "0.3rem", flex: 1 }}>
+                    {item.points.map((point) => (
+                      <li key={point} style={{ fontSize: "0.82rem", lineHeight: 1.5, color: "var(--text-primary)" }}>
+                        {point}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+                <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem", marginTop: "auto" }}>
                   {item.tags.map((tag) => (
                     <span key={tag} style={{ fontSize: "0.75rem", padding: "0.2rem 0.6rem", borderRadius: "0.375rem", background: "var(--accent-blue-dim)", color: "var(--accent-blue)", border: "1px solid rgba(30,58,138,0.15)" }}>
                       {tag}
@@ -68,7 +77,7 @@ export default function Services() {
         <div style={{ textAlign: "center" }}>
           <a
             href="#contacto"
-            style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", fontWeight: 600, padding: "1rem 2rem", borderRadius: "0.75rem", background: "var(--accent-blue)", color: "#FFFFFF", textDecoration: "none", transition: "opacity 0.2s, box-shadow 0.2s", boxShadow: "0 2px 8px rgba(30,58,138,0.3)" }}
+            className="btn-pill btn-pill-primary"
             onMouseEnter={(e) => (e.currentTarget.style.opacity = "0.9")}
             onMouseLeave={(e) => (e.currentTarget.style.opacity = "1")}
           >

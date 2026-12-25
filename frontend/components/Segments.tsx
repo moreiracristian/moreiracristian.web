@@ -56,9 +56,18 @@ export default function Segments() {
                   </p>
                 </div>
 
+                {"kpis" in item && item.kpis && (
+                  <div style={{ display: "flex", flexWrap: "wrap", gap: "0.4rem" }}>
+                    {item.kpis.map((kpi) => (
+                      <span key={kpi} style={{ fontSize: "0.7rem", padding: "0.2rem 0.6rem", borderRadius: "9999px", background: "var(--accent-blue-dim)", color: "var(--accent-blue)", fontWeight: 600 }}>
+                        {kpi}
+                      </span>
+                    ))}
+                  </div>
+                )}
                 <div style={{ display: "flex", flexWrap: "wrap", gap: "0.4rem", marginTop: "auto" }}>
                   {item.examples.map((ex) => (
-                    <span key={ex} style={{ fontSize: "0.7rem", padding: "0.2rem 0.6rem", borderRadius: "0.375rem", background: "var(--accent-blue-dim)", color: "var(--accent-blue)", border: "1px solid rgba(30,58,138,0.15)" }}>
+                    <span key={ex} style={{ fontSize: "0.7rem", padding: "0.2rem 0.6rem", borderRadius: "0.375rem", background: "var(--bg-surface)", color: "var(--text-muted)", border: "1px solid var(--border)" }}>
                       {ex}
                     </span>
                   ))}

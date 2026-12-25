@@ -70,6 +70,11 @@ export default function Problem() {
                 <h3 style={{ fontSize: "1rem", fontWeight: 600, marginBottom: "0.5rem", color: "var(--text-primary)" }}>
                   {card.title}
                 </h3>
+                {"quote" in card && card.quote && (
+                  <p style={{ fontSize: "0.85rem", fontStyle: "italic", color: "var(--accent-orange)", marginBottom: "0.55rem", lineHeight: 1.5 }}>
+                    “{card.quote}”
+                  </p>
+                )}
                 <p style={{ fontSize: "0.875rem", lineHeight: 1.65, color: "var(--text-muted)" }}>
                   {card.desc}
                 </p>

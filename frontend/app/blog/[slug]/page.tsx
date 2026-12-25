@@ -7,6 +7,7 @@ import Link from "next/link";
 import { use } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import WhatsAppFloat from "@/components/WhatsAppFloat";
 
 function renderBlock(block: ContentBlock, i: number) {
   switch (block.type) {
@@ -64,6 +65,7 @@ export default function ArticlePage({ params }: { params: Promise<{ slug: string
           </div>
         </main>
         <Footer />
+        <WhatsAppFloat />
       </>
     );
   }
@@ -170,6 +172,7 @@ export default function ArticlePage({ params }: { params: Promise<{ slug: string
         )}
       </main>
       <Footer />
+      <WhatsAppFloat />
     </>
   );
 }

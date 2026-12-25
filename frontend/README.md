@@ -1,10 +1,5 @@
 # Frontend
 
-Sitio Next.js de [moreiracristian.com.ar](https://moreiracristian.com.ar).
+Aplicación del sitio [moreiracristian.com.ar](https://moreiracristian.com.ar).
 
-La documentación del proyecto está en el [README](../README.md) de la raíz.
-
-```bash
-npm install
-npm run dev
-```
+El objetivo, la solución y el orden del sitio están en el [README](../README.md) de la raíz.

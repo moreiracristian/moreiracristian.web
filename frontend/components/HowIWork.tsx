@@ -45,6 +45,11 @@ export default function HowIWork() {
                   <p style={{ fontSize: "0.875rem", lineHeight: 1.65, color: "var(--text-muted)" }}>
                     {step.desc}
                   </p>
+                  {"deliverable" in step && step.deliverable && (
+                    <p style={{ fontSize: "0.78rem", lineHeight: 1.5, color: "var(--accent-orange)", marginTop: "0.4rem", fontWeight: 600 }}>
+                      {step.deliverable}
+                    </p>
+                  )}
                 </div>
               </div>
             ))}
@@ -68,7 +73,7 @@ export default function HowIWork() {
 
             <div style={{ gridColumn: "span 2", padding: "1.5rem", borderRadius: "1rem", background: "var(--accent-blue-dim)", border: "1px solid rgba(30,58,138,0.15)" }}>
               <p style={{ fontSize: "0.875rem", fontStyle: "italic", lineHeight: 1.7, color: "var(--text-muted)" }}>
-                &ldquo;No entrego un informe y desaparezco. Soy tu respaldo continuo para que entiendas lo que pasa en tu negocio y puedas actuar sobre eso.&rdquo;
+                &ldquo;{h.quote}&rdquo;
               </p>
               <p style={{ fontSize: "0.75rem", marginTop: "0.75rem", fontWeight: 600, color: "var(--accent-blue)" }}>
                 — Cristian Moreira

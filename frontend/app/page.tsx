@@ -3,7 +3,9 @@ import Hero from "@/components/Hero";
 import Problem from "@/components/Problem";
 import Segments from "@/components/Segments";
 import Services from "@/components/Services";
+import Solutions from "@/components/Solutions";
 import HowIWork from "@/components/HowIWork";
+import WhatsAppFloat from "@/components/WhatsAppFloat";
 import Projects from "@/components/Projects";
 import BlogTeaser from "@/components/BlogTeaser";
 import About from "@/components/About";
@@ -22,6 +24,7 @@ export default function Home() {
         <Problem />
         <Segments />
         <Services />
+        <Solutions />
         <HowIWork />
         <Projects />
         <BlogTeaser />
@@ -32,6 +35,7 @@ export default function Home() {
         <Newsletter />
       </main>
       <Footer />
+      <WhatsAppFloat />
     </>
   );
 }
