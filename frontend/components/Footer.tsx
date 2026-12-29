@@ -47,9 +47,9 @@ export default function Footer() {
               <Image
                 src="/icon-light.png"
                 alt="Cristian Moreira"
-                width={40}
+                width={68}
                 height={40}
-                style={{ display: "block" }}
+                style={{ display: "block", width: "68px", height: "auto" }}
               />
             </a>
             <p style={{ fontSize: "0.75rem", lineHeight: 1.7, color: "rgba(255,255,255,0.55)", margin: 0 }}>

@@ -37,6 +37,7 @@ export const t = {
       stat1: { value: "12+", label: "años en retail y consumo masivo" },
       stat2: { value: "4", label: "empresas líderes analizadas" },
       stat3: { value: "100%", label: "confidencialidad garantizada" },
+      stat4: { value: "24 h", label: "respuesta a cada consulta" },
     },
     problem: {
       tag: "El diagnóstico",
@@ -187,7 +188,7 @@ export const t = {
     projects: {
       tag: "Proyectos",
       title: "Casos para decidir con datos",
-      subtitle: "Un trabajo con cliente, un tablero comercial en Power BI y dos análisis propios con datos públicos.",
+      subtitle: "Un trabajo con cliente, un tablero comercial en Power BI y tres análisis propios con datos públicos.",
       cta: "¿Tenés un caso parecido? Hablemos",
       items: [
         {
@@ -218,6 +219,13 @@ export const t = {
           desc: "Cruce de salarios provinciales e inflación para leer presión de costos. En diciembre 2025 el salario promedio en Chaco fue $1.986.799, un 28% debajo del promedio nacional. En mayo 2026 el IPC interanual seguía en 33,2%.",
           tags: ["Python", "IPC", "Salarios"],
           highlight: "Chaco: salario 28% debajo del promedio nacional",
+        },
+        {
+          title: "Inflación general, núcleo y precios regulados",
+          company: "Análisis propio · IPC INDEC · 2024-2026",
+          desc: "Lectura del IPC por componentes para ver qué costos se mueven distinto al índice general. En mayo 2026 la inflación interanual fue 33,2%, la núcleo 32,0% y los regulados 44,5%. Entre enero y mayo de 2026 los regulados acumularon 20,3%, contra 14,7% del nivel general.",
+          tags: ["Python", "IPC", "Costos"],
+          highlight: "Regulados: 44,5% interanual en mayo 2026",
         },
       ],
     },
@@ -498,6 +506,7 @@ export const t = {
       stat1: { value: "12+", label: "years in retail & consumer goods" },
       stat2: { value: "4", label: "leading companies analyzed" },
       stat3: { value: "100%", label: "guaranteed confidentiality" },
+      stat4: { value: "24 h", label: "reply to every inquiry" },
     },
     problem: {
       tag: "The diagnosis",
@@ -647,7 +656,7 @@ export const t = {
     projects: {
       tag: "Projects",
       title: "Cases for deciding with data",
-      subtitle: "One client engagement, a commercial Power BI dashboard, and two original analyses with public data.",
+      subtitle: "One client engagement, a commercial Power BI dashboard, and three original analyses with public data.",
       cta: "Have a similar case? Let's talk",
       items: [
         {
@@ -678,6 +687,13 @@ export const t = {
           desc: "Provincial wages crossed with inflation to read cost pressure. In December 2025 the average wage in Chaco was ARS 1,986,799, 28% below the national average. In May 2026 annual CPI was still 33.2%.",
           tags: ["Python", "CPI", "Wages"],
           highlight: "Chaco: wages 28% below the national average",
+        },
+        {
+          title: "Headline, core, and regulated inflation",
+          company: "Original analysis · INDEC CPI · 2024-2026",
+          desc: "A reading of CPI by component to see which costs move differently from the headline index. In May 2026 annual inflation was 33.2%, core inflation 32.0%, and regulated prices 44.5%. From January to May 2026, regulated prices rose 20.3%, against 14.7% for the general index.",
+          tags: ["Python", "CPI", "Costs"],
+          highlight: "Regulated prices: 44.5% year over year in May 2026",
         },
       ],
     },

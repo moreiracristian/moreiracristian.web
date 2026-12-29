@@ -110,7 +110,7 @@ export default function Hero() {
 
       <div className="section-inner" style={{ marginTop: "3rem" }}>
         <div className="grid-stats">
-          {[h.stat1, h.stat2, h.stat3].map((s) => (
+          {[h.stat1, h.stat2, h.stat3, h.stat4].map((s) => (
             <div
               key={s.label}
               className="stat-card"

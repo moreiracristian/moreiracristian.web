@@ -16,6 +16,154 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: "como-leer-la-inflacion-cuando-tus-costos-no-siguen-el-indice",
+    date: "2026-12-28",
+    readTime: 6,
+    tags: ["Costos", "IPC", "PyMEs"],
+    title: {
+      es: "Cómo leer la inflación cuando tus costos no siguen el índice general",
+      en: "How to read inflation when your costs do not follow the general index",
+    },
+    excerpt: {
+      es: "El IPC general sirve para ubicarse. No alcanza si tu estructura depende de luz, gas, transporte o alquileres regulados. Esos precios pueden correr por otro carril.",
+      en: "Headline CPI is useful for orientation. It is not enough if your cost structure depends on power, gas, transport, or regulated rents. Those prices can move on a different track.",
+    },
+    content: {
+      es: [
+        {
+          type: "paragraph",
+          text: "Cuando una PyME habla de inflación, suele citar un solo número: el IPC del mes o el interanual. Ese dato ordena la conversación. No describe todos los costos. INDEC publica el nivel general, la inflación núcleo y los precios regulados. Crucé esas tres series para ver en qué momentos conviene dejar de mirar solo el índice general. La serie que usé llega a mayo 2026.",
+        },
+        {
+          type: "heading",
+          text: "Tres índices, tres preguntas",
+        },
+        {
+          type: "paragraph",
+          text: "El nivel general mezcla todos los precios del consumo. La núcleo saca estacionales y regulados, y se acerca más a la inflación de mercado. Los regulados agrupan tarifas y precios con intervención pública: varios servicios, transporte y otros valores que no se mueven todos los meses al mismo ritmo que una góndola.",
+        },
+        {
+          type: "list",
+          items: [
+            "Si vendés productos de consumo masivo, el nivel general y la núcleo te dicen si tus precios acompañan al mercado.",
+            "Si tu costo fuerte es luz, gas, agua o transporte, los regulados son la referencia más cercana.",
+            "Si tus dos grupos de costos se mueven distinto, un solo porcentaje de aumento deja a un lado del negocio corto y al otro, pasado.",
+          ],
+        },
+        {
+          type: "heading",
+          text: "En 2026 los regulados se despegaron",
+        },
+        {
+          type: "paragraph",
+          text: "En mayo 2026 el IPC general subió 2,15% en el mes y 33,2% interanual. La núcleo subió 1,9% mensual y 32,0% interanual. Los regulados subieron 2,4% en el mes y 44,5% interanual. El titular del mes no mostraba una disparada. El acumulado de doce meses, sí.",
+        },
+        {
+          type: "paragraph",
+          text: "Entre enero y mayo de 2026 el nivel general acumuló 14,7%. La núcleo, 13,8%. Los regulados, 20,3%. En marzo los regulados subieron 5,08%, contra 3,38% del índice general. En abril, 4,68% contra 2,58%. Una empresa que actualizó precios y costos solo con el IPC general en esos meses quedó corta frente a las tarifas.",
+        },
+        {
+          type: "quote",
+          text: "El índice general sirve para ubicarte. La decisión de precios sale de los costos que realmente pagás.",
+        },
+        {
+          type: "heading",
+          text: "El año también cambia la lectura",
+        },
+        {
+          type: "paragraph",
+          text: "En 2024 el nivel general acumuló 117,8% y los regulados 205,9%. En 2025 la foto fue otra: 31,6% general, 33,1% núcleo y 34,2% regulados. Quien se quedó con la brecha de 2024 leyó 2025 con un mapa viejo. Quien en 2026 volvió a usar solo el 33% interanual tampoco vio el 44,5% de los regulados.",
+        },
+        {
+          type: "heading",
+          text: "Tres números para el cierre del mes",
+        },
+        {
+          type: "list",
+          items: [
+            "IPC general e interanual, para saber en qué contexto está el mercado.",
+            "IPC de regulados, si tu estructura depende de tarifas y transporte.",
+            "Tus propios costos críticos contra el mes anterior y contra el mismo mes del año pasado. El índice es contexto. Tu factura es el dato.",
+          ],
+        },
+        {
+          type: "paragraph",
+          text: "Con esos tres números se puede decidir un precio, un recargo o un recorte con menos intuición. Si la factura de luz subió más que tus ventas, el problema no es el titular de inflación: es el margen de ese mes.",
+        },
+        {
+          type: "paragraph",
+          text: "Si querés armar esa lectura con tus costos y tus precios, escribime. En la primera conversación vemos qué series te sirven y qué indicador conviene seguir primero.",
+        },
+      ],
+      en: [
+        {
+          type: "paragraph",
+          text: "When an SME talks about inflation, it usually quotes a single number: monthly or annual CPI. That figure frames the conversation. It does not describe every cost. INDEC publishes the headline index, core inflation, and regulated prices. I crossed those three series to see when it stops making sense to watch only the headline. The series I used runs through May 2026.",
+        },
+        {
+          type: "heading",
+          text: "Three indexes, three questions",
+        },
+        {
+          type: "paragraph",
+          text: "The headline index mixes all consumer prices. Core inflation strips out seasonal and regulated items, and sits closer to market inflation. Regulated prices group tariffs and publicly influenced prices: several utilities, transport, and other values that do not move every month at the same pace as a shelf price.",
+        },
+        {
+          type: "list",
+          items: [
+            "If you sell consumer goods, headline and core CPI tell you whether your prices are keeping up with the market.",
+            "If your heavy cost is power, gas, water, or transport, regulated prices are the closer reference.",
+            "If those two cost groups move differently, a single increase leaves one side of the business short and the other overshot.",
+          ],
+        },
+        {
+          type: "heading",
+          text: "In 2026 regulated prices pulled away",
+        },
+        {
+          type: "paragraph",
+          text: "In May 2026 headline CPI rose 2.15% in the month and 33.2% year over year. Core inflation rose 1.9% monthly and 32.0% annually. Regulated prices rose 2.4% in the month and 44.5% year over year. The monthly headline did not show a spike. The twelve-month accumulation did.",
+        },
+        {
+          type: "paragraph",
+          text: "From January to May 2026 the headline index accumulated 14.7%. Core inflation, 13.8%. Regulated prices, 20.3%. In March regulated prices rose 5.08%, against 3.38% for the headline index. In April, 4.68% against 2.58%. A company that updated prices and costs only with headline CPI in those months fell short of the tariffs.",
+        },
+        {
+          type: "quote",
+          text: "The headline index helps you get oriented. The pricing decision comes from the costs you actually pay.",
+        },
+        {
+          type: "heading",
+          text: "The year also changes the reading",
+        },
+        {
+          type: "paragraph",
+          text: "In 2024 the headline index accumulated 117.8% and regulated prices 205.9%. In 2025 the picture was different: 31.6% headline, 33.1% core, and 34.2% regulated. Anyone who kept the 2024 gap read 2025 with an old map. Anyone who in 2026 again used only the 33% annual figure also missed the 44.5% in regulated prices.",
+        },
+        {
+          type: "heading",
+          text: "Three numbers for the monthly close",
+        },
+        {
+          type: "list",
+          items: [
+            "Headline and annual CPI, to know the market context.",
+            "Regulated CPI, if your structure depends on tariffs and transport.",
+            "Your own critical costs against the previous month and the same month last year. The index is context. Your bill is the data.",
+          ],
+        },
+        {
+          type: "paragraph",
+          text: "With those three numbers you can decide a price, a surcharge, or a cut with less guesswork. If the power bill rose more than your sales, the problem is not the inflation headline: it is that month's margin.",
+        },
+        {
+          type: "paragraph",
+          text: "If you want to build that reading with your costs and your prices, reach out. In the first conversation we can see which series are useful and which indicator is worth tracking first.",
+        },
+      ],
+    },
+  },
+  {
     slug: "como-leer-un-tablero-comercial-de-ventas",
     date: "2026-12-19",
     readTime: 7,

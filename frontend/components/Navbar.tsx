@@ -65,9 +65,8 @@ export default function Navbar() {
           justifyContent: "space-between",
         }}
       >
-        <a href={isHome ? "#inicio" : "/"} style={{ textDecoration: "none", display: "flex", alignItems: "center", gap: "0.65rem" }}>
-          <Image src="/icon-orange.png" alt="Cristian Moreira" width={34} height={34} style={{ display: "block" }} priority />
-          <span style={{ fontWeight: 800, fontSize: "0.95rem", color: "#111111" }}>Cristian Moreira</span>
+        <a href={isHome ? "#inicio" : "/"} style={{ textDecoration: "none", display: "flex", alignItems: "center" }}>
+          <Image src="/icon-orange.png" alt="Cristian Moreira" width={58} height={34} style={{ display: "block", width: "58px", height: "auto" }} priority />
         </a>
 
         <div className="hidden md:flex" style={{ alignItems: "center", gap: "2rem" }}>
