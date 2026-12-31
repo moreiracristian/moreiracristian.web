@@ -1,9 +1,9 @@
 "use client";
 
 import { useLang } from "@/contexts/LanguageContext";
-import { ShoppingCart, Truck, Store, Building2 } from "lucide-react";
+import { ShoppingCart, Truck, Store, Route, HeartPulse, Building2 } from "lucide-react";
 
-const iconMap = { ShoppingCart, Truck, Store, Building2 } as const;
+const iconMap = { ShoppingCart, Truck, Store, Route, HeartPulse, Building2 } as const;
 type IconKey = keyof typeof iconMap;
 
 export default function Segments() {

@@ -1,9 +1,9 @@
 "use client";
 
 import { useLang } from "@/contexts/LanguageContext";
-import { TrendingDown, Package, BarChart2, Clock } from "lucide-react";
+import { TrendingDown, Package, BarChart2, Clock, Percent, PieChart } from "lucide-react";
 
-const iconMap = { TrendingDown, Package, BarChart2, Clock } as const;
+const iconMap = { TrendingDown, Package, BarChart2, Clock, Percent, PieChart } as const;
 type IconKey = keyof typeof iconMap;
 
 export default function Problem() {

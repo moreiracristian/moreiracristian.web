@@ -9,8 +9,8 @@ La solución que ofrece es ordenar esos datos, armar tableros y reportes, y deja
 La home recorre el problema, la oferta y el contacto, en este orden:
 
 1. **Inicio** — propuesta de valor y un ejemplo de tablero de ventas y margen.
-2. **El diagnóstico** — dolores habituales: precios, inventario, KPIs y planillas.
-3. **Para quién trabajo** — retail, mayoristas, comercios y empresas sin equipo de datos.
+2. **El diagnóstico** — dolores habituales: precios, inventario, KPIs, planillas, costos que se despegan y mix de ventas.
+3. **Para quién trabajo** — retail, mayoristas, comercios, logística, salud y empresas sin equipo de datos.
 4. **Servicios** — precios y márgenes, dashboards, automatización de reportes, inventario, organización de datos y consultoría.
 5. **Soluciones concretas** — tablero de ventas y margen, costos y promociones, reportes que se actualizan solos.
 6. **Cómo trabajo** — diagnóstico, orden y diseño, construcción, uso y acompañamiento.
