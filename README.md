@@ -14,7 +14,7 @@ La home recorre el problema, la oferta y el contacto, en este orden:
 4. **Servicios** — precios y márgenes, dashboards, automatización de reportes, inventario, organización de datos y consultoría.
 5. **Soluciones concretas** — tablero de ventas y margen, costos y promociones, reportes que se actualizan solos.
 6. **Cómo trabajo** — diagnóstico, orden y diseño, construcción, uso y acompañamiento.
-7. **Proyectos** — un trabajo con cliente, un tablero comercial en Power BI y tres análisis propios con datos públicos.
+7. **Proyectos** — un trabajo con cliente, un tablero comercial en Power BI y cuatro análisis propios con datos públicos.
 8. **Blog** — artículos prácticos, sin jerga técnica.
 9. **Sobre mí** — trayectoria en retail y formación en datos.
 10. **Proyectos más complejos** — integración, base ordenada y uso; pipelines, automatización, modelos predictivos y BI con muchas fuentes.

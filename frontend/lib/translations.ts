@@ -200,7 +200,7 @@ export const t = {
     projects: {
       tag: "Proyectos",
       title: "Casos para decidir con datos",
-      subtitle: "Un trabajo con cliente, un tablero comercial en Power BI y tres análisis propios con datos públicos.",
+      subtitle: "Un trabajo con cliente, un tablero comercial en Power BI y cuatro análisis propios con datos públicos.",
       cta: "¿Tenés un caso parecido? Hablemos",
       items: [
         {
@@ -238,6 +238,13 @@ export const t = {
           desc: "Lectura del IPC por componentes para ver qué costos se mueven distinto al índice general. En mayo 2026 la inflación interanual fue 33,2%, la núcleo 32,0% y los regulados 44,5%. Entre enero y mayo de 2026 los regulados acumularon 20,3%, contra 14,7% del nivel general.",
           tags: ["Python", "IPC", "Costos"],
           highlight: "Regulados: 44,5% interanual en mayo 2026",
+        },
+        {
+          title: "Empleo registrado y el golpe en la construcción",
+          company: "Análisis propio · OEDE · 2023-2025",
+          desc: "Lectura de asalariados registrados del sector privado por provincia y rama. En el 3° trimestre de 2025 Chaco tenía 76.479 puestos, un 10,4% menos que en el mismo trimestre de 2023. En ese lapso la construcción pasó de 8.172 a 4.160 puestos. El comercio seguía concentrando el 29,9% del empleo registrado.",
+          tags: ["Python", "OEDE", "Empleo"],
+          highlight: "Chaco: la construcción perdió casi la mitad de los puestos",
         },
       ],
     },
@@ -694,7 +701,7 @@ export const t = {
     projects: {
       tag: "Projects",
       title: "Cases for deciding with data",
-      subtitle: "One client engagement, a commercial Power BI dashboard, and three original analyses with public data.",
+      subtitle: "One client engagement, a commercial Power BI dashboard, and four original analyses with public data.",
       cta: "Have a similar case? Let's talk",
       items: [
         {
@@ -732,6 +739,13 @@ export const t = {
           desc: "A reading of CPI by component to see which costs move differently from the headline index. In May 2026 annual inflation was 33.2%, core inflation 32.0%, and regulated prices 44.5%. From January to May 2026, regulated prices rose 20.3%, against 14.7% for the general index.",
           tags: ["Python", "CPI", "Costs"],
           highlight: "Regulated prices: 44.5% year over year in May 2026",
+        },
+        {
+          title: "Registered employment and the construction shock",
+          company: "Original analysis · OEDE · 2023-2025",
+          desc: "A reading of registered private-sector jobs by province and industry. In the third quarter of 2025 Chaco had 76,479 jobs, 10.4% fewer than in the same quarter of 2023. Over that span construction fell from 8,172 to 4,160 jobs. Retail and wholesale still made up 29.9% of registered employment.",
+          tags: ["Python", "OEDE", "Employment"],
+          highlight: "Chaco: construction lost almost half of its jobs",
         },
       ],
     },
